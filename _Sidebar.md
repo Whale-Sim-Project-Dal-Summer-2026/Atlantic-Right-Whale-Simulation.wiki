@@ -2,31 +2,31 @@
 
 ## Scientific Side
 
-&emsp; ⤷ Environment
+&emsp;&emsp; ⤷ Environment
 
-&emsp; ⤷ Whale
+&emsp;&emsp;&emsp;&emsp; ⤷ Whale
 
-&emsp;&emsp; ⤷ Model
+&emsp;&emsp;&emsp;&emsp; ⤷ Model
 
-&emsp;&emsp; ⤷ Animation
+&emsp;&emsp;&emsp;&emsp; ⤷ Animation
 
-&emsp; ⤷ Gear
+&emsp;&emsp; ⤷ Gear
 
-&emsp;&emsp; ⤷ Animation
+&emsp;&emsp;&emsp;&emsp; ⤷ Animation
 
-&emsp; ⤷ UI
+&emsp;&emsp; ⤷ UI
 
-&emsp;&emsp; ⤷ Some Component
+&emsp;&emsp;&emsp;&emsp; ⤷ Some Component
 
 
 ## Public Side
 
-&emsp; ⤷ Modifications to Science Side
+&emsp;&emsp; ⤷ Modifications to Science Side
 
-&emsp; ⤷ UI
+&emsp;&emsp; ⤷ UI
 
-&emsp;&emsp; ⤷ Some Component
+&emsp;&emsp;&emsp;&emsp; ⤷ Some Component
 
-&emsp; ⤷ Levels
+&emsp;&emsp; ⤷ Levels
 
-&emsp; ⤷ Controls
+&emsp;&emsp; ⤷ Controls
