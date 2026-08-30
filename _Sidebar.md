@@ -1,6 +1,6 @@
 > !!! WIP !!!
 
-## Home &nbsp;<a href="Home"><img src="https://github.com/Whale-Sim-Project-Dal-Summer-2026/Atlantic-Right-Whale-Simulation/blob/Docs/Assets/Textures/UI/Scrubber/fwd.png" alt="Alt text" width="5%"></a>
+## Home &nbsp;<a href="Home"><img src="https://github.com/Whale-Sim-Project-Dal-Summer-2026/Atlantic-Right-Whale-Simulation/blob/Docs/Assets/Textures/UI/Scrubber/fwd.png" alt="Alt text" width="20"></a>
 
 ## Scientific Side
 
