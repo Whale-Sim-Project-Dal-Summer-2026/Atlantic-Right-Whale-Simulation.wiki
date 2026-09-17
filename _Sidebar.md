@@ -33,4 +33,4 @@
 
 &emsp;&emsp; ⤷ Controls
 
-## Development
+## Development &nbsp;<a href="Development"><img src="https://github.com/Whale-Sim-Project-Dal-Summer-2026/Atlantic-Right-Whale-Simulation/blob/Docs/Assets/Textures/UI/Scrubber/fwd.png" alt="Alt text" width="20"></a>
