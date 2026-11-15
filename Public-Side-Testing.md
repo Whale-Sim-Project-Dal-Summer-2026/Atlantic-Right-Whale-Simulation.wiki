@@ -6,6 +6,10 @@ This section outlines actions to take to verify that new changes haven't broken 
 
 # General
 
+
 # Playback Scenes
 
+
 # Free Swim Scenes  
+## Controls
+- [ ] Make sure all controls
