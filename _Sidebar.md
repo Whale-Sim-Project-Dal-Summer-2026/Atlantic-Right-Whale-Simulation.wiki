@@ -34,3 +34,11 @@
 &emsp;&emsp; ⤷ Controls
 
 ## Development &nbsp;<a href="Development"><img src="https://github.com/Whale-Sim-Project-Dal-Summer-2026/Atlantic-Right-Whale-Simulation/blob/Docs/Assets/Textures/UI/Scrubber/fwd.png" alt="Alt text" width="20"></a>
+
+&emsp;&emsp; ⤷ Scientific Side
+
+&emsp;&emsp;&emsp;&emsp; ⤷ Scientific Side Testing
+
+&emsp;&emsp; ⤷ Public Side
+
+&emsp;&emsp;&emsp;&emsp; ⤷ Public Side Testing &nbsp;<a href="Public Side Testing"><img src="https://github.com/Whale-Sim-Project-Dal-Summer-2026/Atlantic-Right-Whale-Simulation/blob/Docs/Assets/Textures/UI/Scrubber/fwd.png" alt="Alt text" width="20"></a>
