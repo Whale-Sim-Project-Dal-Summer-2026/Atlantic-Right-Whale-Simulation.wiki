@@ -3,9 +3,9 @@ This page covers everything related to testing public-side-specific functionalit
 > [!IMPORTANT]
 > Make sure to continuously update this page as development progresses and track known issues to make sure they do not return.
 
-# Regression Testing Plan
+# Regression Testing
 
-This section outlines actions to take to verify that new changes haven't broken anything. It is usually sufficient to check these things in the editor, but when creating a new build, these checks should be done on the build.
+This section outlines things to check to verify that new changes haven't broken anything. It is usually sufficient to check these in the editor, but when creating a new build, these checks should be done on the build.
 
 > [!IMPORTANT]
 > When testing, start from the build's starting scene. 
