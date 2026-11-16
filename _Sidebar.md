@@ -1,12 +1,10 @@
 > !!! WIP !!!
 
-## Home &nbsp;<a href="Home"><img src="https://github.com/Whale-Sim-Project-Dal-Summer-2026/Atlantic-Right-Whale-Simulation/blob/Docs/Assets/Textures/UI/Scrubber/fwd.png" alt="Alt text" width="20"></a>
+## Home &nbsp;<a href="Home"><img src="https://github.com/Whale-Sim-Project-Dal-Summer-2026/Atlantic-Right-Whale-Simulation/blob/Docs/Assets/Textures/UI/Scrubber/fwd.png" alt="Go to Home" width="20"></a>
 
-## Scientific Side
+## Simulation
 
-&emsp;&emsp; ⤷ Environment
-
-&emsp;&emsp;&emsp;&emsp; ⤷ Whale
+&emsp;&emsp; ⤷ Whale
 
 &emsp;&emsp;&emsp;&emsp; ⤷ Model
 
@@ -14,24 +12,15 @@
 
 &emsp;&emsp; ⤷ Gear
 
-&emsp;&emsp;&emsp;&emsp; ⤷ Animation
+&emsp;&emsp; ⤷ Environment
+
+## Scientific Side
 
 &emsp;&emsp; ⤷ UI
-
-&emsp;&emsp;&emsp;&emsp; ⤷ Some Component
-
 
 ## Public Side
 
-&emsp;&emsp; ⤷ Modifications to Science Side
-
 &emsp;&emsp; ⤷ UI
-
-&emsp;&emsp;&emsp;&emsp; ⤷ Some Component
-
-&emsp;&emsp; ⤷ Levels
-
-&emsp;&emsp; ⤷ Controls
 
 ## Development &nbsp;<a href="Development"><img src="https://github.com/Whale-Sim-Project-Dal-Summer-2026/Atlantic-Right-Whale-Simulation/blob/Docs/Assets/Textures/UI/Scrubber/fwd.png" alt="Alt text" width="20"></a>
 
