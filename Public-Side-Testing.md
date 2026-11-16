@@ -95,6 +95,12 @@ This section outlines actions to take to verify that new changes haven't broken 
 
 #### Scrubber
 
+- Buttons work
+  - [ ] Cameras
+  - [ ] Pause/play
+  - [ ] Reset
+- [ ] Reset works
+  - [ ] On pause
 - Feedback works
   - [ ] Camera buttons
   - [ ] Pause/play button
@@ -102,6 +108,8 @@ This section outlines actions to take to verify that new changes haven't broken 
   - [ ] Paused
   - [ ] Pause/play button disabled
   - [ ] Bar at 100%
+  - [ ] Help popup works properly
+  - [ ] Toggle UI works properly
 
 #### Help Popup 
 
@@ -123,6 +131,7 @@ This section outlines actions to take to verify that new changes haven't broken 
 
 - [ ] If the whale is above water, ensure that diving back into the water occurs
 - [ ] Speed decreases
+- [ ] Reset works
 
 ### Controls
 
