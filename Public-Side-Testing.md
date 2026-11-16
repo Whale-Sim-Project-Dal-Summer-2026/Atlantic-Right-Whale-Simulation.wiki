@@ -15,7 +15,14 @@ This section outlines actions to take to verify that new changes haven't broken 
 ### UI
 
 #### Toggle UI
-- [ ]
+
+- On hide UI:
+  - [ ] Help popup input disabled
+  - [ ] Viewer popup disabled
+- Toggle UI button image updates
+- Popup interactions: 
+  - [ ] Showing popup should be closed on hide UI
+  - [ ] Showing popup should not be reopened on show UI
 
 #### Help Popup 
 
@@ -37,15 +44,34 @@ This section outlines actions to take to verify that new changes haven't broken 
 - [ ] Images from `/Private/` are displayed
 - [ ] Back closes popup
 
-#### Feedback
-
-- Toggle UI button updates
-  - [ ] After clicking button
-  - [ ] After input
-
 #### Telemetry
 
 - [ ] Properly updating
+
+#### Tutorial
+
+- [ ] Simulation paused until input 
+
+#### Idle Mode
+
+- [ ] Idle mode entered
+- On idle:
+  - [ ] All UI hidden
+  - [ ] Facts cycling
+  - [ ] Playing
+  - [ ] Input enabled if disabled before idle mode
+- Leaving idle: 
+  - [ ] UI showing
+    - [ ] Even if hidden before entering idle
+  - [ ] Any popups open before idle mode should be closed
+  - [ ] Playing 
+    - [ ] Even if paused upon entering idle
+
+#### Fun facts
+
+- [ ] Fun facts cycling
+- [ ] Clicking fun facts loads next fact
+
 <!-- -------------------------------------------------------- --> 
 
 ## Playback Scenes
@@ -63,13 +89,19 @@ This section outlines actions to take to verify that new changes haven't broken 
 
 ### UI
 
-#### Feedback
+#### Toggle UI
 
-- Feedback works for all controls
-  - [ ] Camera buttons
-  - [ ] Pause/play button
+- [ ] Scrubber still showing
 
 #### Scrubber
+
+- Feedback works
+  - [ ] Camera buttons
+  - [ ] Pause/play button
+- End of playback behaviour correct
+  - [ ] Paused
+  - [ ] Pause/play button disabled
+  - [ ] Bar at 100%
 
 #### Help Popup 
 
@@ -77,6 +109,13 @@ This section outlines actions to take to verify that new changes haven't broken 
   - [ ] Camera 1 (orbit) 
   - [ ] Camera 2 (free) 
   - [ ] Camera 3 (POV) 
+
+#### Idle Mode
+
+- [ ] Idle mode entered at end of playback
+- [ ] Playback loops
+
+<!-- -------------------------------------------------------- --> 
 
 ## Free Swim Scenes  
 
@@ -88,18 +127,17 @@ This section outlines actions to take to verify that new changes haven't broken 
 ### Controls
 
 - All controls work as outlined in the help popup
-  - [ ] First-person camera
-  - [ ] Third-person camera 
-  - [ ] Auto camera (orbit)
+  - [ ] Camera 1 (orbit) 
+  - [ ] Camera 3 (POV)
 - Controls displayed match camera
-  - [ ] First-person camera 
-  - [ ] Third-person camera
-  - [ ] Auto camera (orbit)
+  - [ ] Camera 1 (orbit) 
+  - [ ] Camera 3 (POV)
+- [ ] Camera 2 (free) disabled
 
 ### UI
 
 #### Help Popup 
 
-- [ ] Controls displayed match camera
-  - [ ] First-person camera 
-  - [ ] Third-person camera
+- Controls displayed match camera
+  - [ ] Camera 1 (orbit) 
+  - [ ] Camera 3 (POV)
