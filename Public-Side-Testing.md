@@ -17,7 +17,11 @@ This section outlines things to check to verify that new changes haven't broken 
 #### Toggle UI
 
 - On hide UI:
-  - [ ] Viewer popup disabled
+  - Input still works
+    - [ ] Scenarios input
+    - [ ] Help popup input
+    - [ ] Cameras input
+  - [ ] Viewer popup works
 - [ ] Toggle UI button image updates
 - Popup interactions: 
   - [ ] Showing popup should be closed on hide UI
@@ -90,7 +94,9 @@ This section outlines things to check to verify that new changes haven't broken 
 
 #### Toggle UI
 
-- [ ] Scrubber still showing
+- Scrubber 
+  - [ ] Still showing
+  - [ ] Input working
 
 #### Scrubber
 
