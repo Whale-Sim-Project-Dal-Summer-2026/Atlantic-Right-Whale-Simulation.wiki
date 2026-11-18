@@ -17,7 +17,6 @@ This section outlines things to check to verify that new changes haven't broken 
 #### Toggle UI
 
 - On hide UI:
-  - [ ] Help popup input disabled
   - [ ] Viewer popup disabled
 - [ ] Toggle UI button image updates
 - Popup interactions: 
