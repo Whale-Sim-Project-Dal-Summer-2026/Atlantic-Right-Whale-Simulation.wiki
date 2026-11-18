@@ -69,6 +69,10 @@ This section outlines things to check to verify that new changes haven't broken 
   - [ ] Any popups open before idle mode should be closed
   - [ ] Playing 
     - [ ] Even if paused upon entering idle
+- Help popup interaction: 
+  - [ ] Enter idle mode correctly when help popup is open
+  - [ ] Leave idle mode properly when help popup was open
+- [ ] Don't go idle during tutorials
 
 #### Fun facts
 
